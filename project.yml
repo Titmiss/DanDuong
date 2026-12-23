@@ -1,0 +1,15 @@
+name: DanDuong
+targets:
+  DanDuong:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: [main.m]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.onepower.danduong
+      CLANG_ENABLE_MODULES: YES
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: Ket noi dong ho
